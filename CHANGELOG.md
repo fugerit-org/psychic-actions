@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed
+
+- [maven-build-scan][maven-container-publish] updated `stCarolas/setup-maven` from `v5` to `v5.1` for Node.js 24 support <https://github.com/stCarolas/setup-maven/releases/tag/v5.1>
+
 ## [1.3.3] - 2026-12-05
 
 ### Changed
