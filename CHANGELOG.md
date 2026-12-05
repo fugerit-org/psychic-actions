@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.3.3] - 2026-12-05
+
 ### Changed
 
 - node-version default value 20 -> 26 <https://blog.github.com/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/>
