@@ -52,7 +52,7 @@ inputs:
   node-version:
     description: 'Node version'
     required: true
-    default: '20'
+    default: '26'
   disable-maven-dependency-submission:
     description: 'Disable maven dependency submission, deprecated, substituted by enable-maven-dependency-submission'
     required: true
